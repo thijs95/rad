@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2849">
+<title>Rad van Fortuin – antwoorden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE   Isah-huisstijl, rustig en groot: één handeling per scherm
+IDEA    de antwoordknoppen van een spelshow in je hand
+COLOUR  #0a2849 grond, #007dc3 knoppen, wit; #ea6345 alleen voor fouten
+TYPE    Montserrat voor koppen en letters, Nunito Sans voor tekst
+*/
+:root{--navy:#0a2849;--blue:#007dc3;--lb:#7cc4ee;--acc:#ea6345;--head:'Montserrat','Segoe UI',system-ui,sans-serif;--body:'Nunito Sans','Segoe UI',system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0}
+[hidden]{display:none!important}
+html,body{min-height:100%}
+body{background:var(--navy);color:#fff;font:17px/1.45 var(--body);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+ background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.8px),radial-gradient(ellipse at 80% 0%,rgba(0,125,195,.55),transparent 60%);background-size:44px 44px,100% 100%}
+header{display:flex;align-items:center;gap:12px;padding:16px 18px 6px}
+header .lp{background:#fff;border-radius:10px;padding:8px 10px 6px;display:flex}
+header .lp img{height:20px;width:auto;display:block}
+header b{display:block;font:800 19px/1.1 var(--head)}
+header small{display:block;font-weight:700;color:var(--lb);font-size:14px}
+main{flex:1;display:flex;flex-direction:column;padding:12px 18px 18px;max-width:560px;width:100%;margin:0 auto}
+section{display:flex;flex-direction:column;gap:14px;flex:1}
+h1{font:800 30px/1.1 var(--head);text-wrap:balance}
+.lead{color:#d7e6f2;font-weight:600}
+.who{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:rgba(255,255,255,.12);border-radius:99px;padding:6px 14px;font-weight:800;font-size:15px}
+.who i{width:9px;height:9px;border-radius:50%;background:var(--lb);display:inline-block}
+.teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.teams button{font:800 16px var(--body);color:#fff;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);border-radius:12px;min-height:52px;padding:8px 10px;cursor:pointer;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.teams button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
+label{display:grid;gap:6px;font-weight:800;color:var(--lb);font-size:15px}
+input{font:800 30px var(--head);letter-spacing:.3em;text-align:center;color:var(--navy);background:#fff;border:0;border-radius:12px;padding:10px;width:100%}
+input:focus{outline:3px solid var(--lb)}
+.go{font:800 19px var(--body);background:var(--blue);color:#fff;border:0;border-radius:14px;min-height:58px;cursor:pointer}
+.go[disabled]{opacity:.45}
+.msg{border-radius:12px;padding:10px 14px;font-weight:700}
+.msg.err{background:var(--acc);color:#fff}
+.msg.ok{background:rgba(124,196,238,.18);color:#fff}
+.qn{font:800 15px var(--body);color:var(--lb);text-transform:none}
+.abcd{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;max-height:420px}
+.abcd button{font:800 64px/1 var(--head);color:#fff;background:var(--blue);border:4px solid transparent;border-radius:20px;min-height:120px;cursor:pointer;position:relative;transition:transform .12s}
+.abcd button:active{transform:scale(.97)}
+.abcd button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:var(--lb)}
+.abcd button small{position:absolute;left:0;right:0;bottom:10px;font:800 13px var(--body);letter-spacing:.02em}
+.hint{color:#b9cfe0;font-size:15px;font-weight:600}
+.big{font:800 22px/1.3 var(--head)}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.dots i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.3);animation:b 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes b{50%{background:#fff}}
+footer{padding:0 18px 18px;text-align:center}
+footer button{font:700 14px var(--body);color:#b9cfe0;background:none;border:0;text-decoration:underline;cursor:pointer;min-height:44px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><span class="lp"><img src="data:image/png;base64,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" alt="Isah"></span><div><b>Rad van Fortuin</b><small id="sub">Antwoorden</small></div></header>
+<main>
+  <section id="vLoad"><h1>Verbinden…</h1><p class="lead" id="loadTxt">Even geduld, we zoeken het spel.</p><div class="dots"><i></i><i></i><i></i></div></section>
+
+  <section id="vLogin" hidden>
+    <h1>Welk team zijn jullie?</h1>
+    <p class="lead">Eén persoon per team meldt zich aan. De teamcode staat op jullie briefje.</p>
+    <div class="teams" id="teamList"></div>
+    <label for="code">Teamcode<input id="code" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="····"></label>
+    <button class="go" id="btnJoin" disabled>Aanmelden</button>
+    <p class="msg" id="loginMsg" hidden></p>
+  </section>
+
+  <section id="vWait" hidden>
+    <span class="who"><i></i><span class="whoName"></span></span>
+    <h1>Wacht op de volgende vraag</h1>
+    <p class="lead">Zodra de spelleider een vraag laat zien, verschijnen hier de knoppen. Je hoeft niet opnieuw te scannen.</p>
+    <p class="msg ok" id="lastTxt" hidden></p>
+    <div class="dots"><i></i><i></i><i></i></div>
+  </section>
+
+  <section id="vQ" hidden>
+    <span class="who"><i></i><span class="whoName"></span></span>
+    <div><p class="qn" id="qn"></p><h1>Kies jullie antwoord</h1></div>
+    <div class="abcd" id="abcd"></div>
+    <p class="msg" id="sentTxt" hidden></p>
+    <p class="hint">Wisselen mag, tot de spelleider het antwoord laat zien. Het laatste antwoord telt.</p>
+  </section>
+
+  <section id="vErr" hidden>
+    <h1>Deze link werkt niet</h1>
+    <p class="lead">Scan de QR-code op het grote scherm opnieuw.</p>
+  </section>
+</main>
+<footer><button id="btnOut" hidden>Ander team? Afmelden</button></footer>
+
+<script>
+{
+const P=new URLSearchParams(location.search);
+const BASE=(P.get('s')||'').replace(/[^A-Za-z0-9_-]/g,'');
+const SRV=(()=>{const h=P.get('h');try{if(h){const u=new URL(h);if(u.protocol==='https:'||u.hostname==='localhost'||u.hostname==='127.0.0.1')return u.origin}}catch(e){}return 'https://ntfy.sh'})();
+const VQ=+P.get('v')||0;
+const KEY='rvf:'+BASE;
+const $=s=>document.querySelector(s);
+const show=id=>{['vLoad','vLogin','vWait','vQ','vErr'].forEach(x=>$('#'+x).hidden=x!==id);$('#btnOut').hidden=!(me&&(id==='vWait'||id==='vQ'))};
+let me=null,st=null,chosen=null,pend={},lastSent={},pick=null;
+try{me=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+
+const b64=u=>btoa(String.fromCharCode(...u)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const nonce=()=>b64(crypto.getRandomValues(new Uint8Array(9)));
+async function teamKey(t,code){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(BASE+'|'+t+'|'+code));return crypto.subtle.importKey('raw',h,'AES-GCM',false,['encrypt'])}
+async function send(kind,extra,who){
+  const w=who||me;const n=nonce();const body=JSON.stringify(Object.assign({k:kind,n,ts:Date.now()},extra||{}));
+  const iv=crypto.getRandomValues(new Uint8Array(12));
+  const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await teamKey(w.t,w.code),new TextEncoder().encode(body)));
+  const p=new Promise(res=>{pend[n]=res;setTimeout(()=>{if(pend[n]){delete pend[n];res(null)}},9000)});
+  try{const r=await fetch(SRV+'/'+BASE+'-a',{method:'POST',body:w.t+'.'+b64(iv)+'.'+b64(ct)});if(!r.ok)throw 0}catch(e){delete pend[n];return 'net'}
+  return p;
+}
+function teamName(t){const x=st&&st.teams.find(a=>a[0]===t);return x?x[1]:'Jullie team'}
+function render(){
+  if(!BASE){show('vErr');return}
+  if(!st){show('vLoad');return}
+  $('#sub').textContent=st.title||'Antwoorden';
+  if(!me||!st.teams.some(a=>a[0]===me.t)){me=null;renderLogin();show('vLogin');return}
+  document.querySelectorAll('.whoName').forEach(e=>e.textContent=teamName(me.t));
+  if(st.q){
+    $('#qn').textContent='Vraag '+st.q;
+    const opts=(st.o||'ABCD').split('');const mine=lastSent[st.q];
+    const html=opts.map(L=>`<button data-a="${L}" aria-pressed="${mine===L||pick===L}">${L}${mine===L?'<small>verstuurd</small>':''}</button>`).join('');
+    if($('#abcd')._h!==html){$('#abcd')._h=html;$('#abcd').innerHTML=html}
+    show('vQ');
+  }else{
+    const qs=Object.keys(lastSent).map(Number).sort((a,b)=>b-a);
+    $('#lastTxt').hidden=!qs.length;if(qs.length)$('#lastTxt').textContent=`Jullie antwoord op vraag ${qs[0]}: ${lastSent[qs[0]]}`;
+    show('vWait');
+  }
+}
+function renderLogin(){
+  const html=st.teams.map(a=>`<button data-t="${a[0].replace(/[^A-Za-z0-9_-]/g,'')}" aria-pressed="${chosen===a[0]}"></button>`).join('');
+  if($('#teamList')._h!==html){$('#teamList')._h=html;$('#teamList').innerHTML=html;[...$('#teamList').children].forEach(b=>{b.textContent=teamName(b.dataset.t)})}
+  $('#btnJoin').disabled=!chosen||!/^\d{4}$/.test($('#code').value);
+}
+$('#teamList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;chosen=b.dataset.t;$('#teamList')._h=null;renderLogin()});
+$('#code').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,4);renderLogin()});
+$('#btnJoin').addEventListener('click',async()=>{
+  const who={t:chosen,code:$('#code').value};const m=$('#loginMsg');
+  $('#btnJoin').disabled=true;m.hidden=false;m.className='msg ok';m.textContent='Even controleren…';
+  const r=await send('join',{},who);
+  if(r&&r.r==='join'){me=who;try{localStorage.setItem(KEY,JSON.stringify(me))}catch(e){}m.hidden=true;render()}
+  else{m.className='msg err';m.textContent=r==='net'?'Geen verbinding. Controleer je internet en probeer opnieuw.':'Geen bevestiging. Klopt de teamcode? Is de spelleider al begonnen?';renderLogin()}
+});
+$('#abcd').addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b||!st||!st.q)return;
+  const L=b.dataset.a,q=st.q,a='ABCD'.indexOf(L);pick=L;$('#abcd')._h=null;render();
+  const m=$('#sentTxt');m.hidden=false;m.className='msg ok';m.textContent=`Antwoord ${L} versturen…`;
+  const r=await send('ans',{q,a});
+  if(pick!==L)return;
+  if(r&&r.r==='ans'){lastSent[q]=L;m.textContent=`Antwoord ${L} is binnen.`}
+  else if(r&&r.r==='late'){m.className='msg err';m.textContent='Te laat: deze vraag is al gesloten.'}
+  else{m.className='msg err';m.textContent=r==='net'?'Geen verbinding. Tik nogmaals op je antwoord.':'Nog geen bevestiging. Tik nogmaals op je antwoord.'}
+  $('#abcd')._h=null;render();
+});
+$('#btnOut').addEventListener('click',()=>{me=null;chosen=null;try{localStorage.removeItem(KEY)}catch(e){}$('#code').value='';render()});
+
+function onState(s){if(!s||s.k!=='st')return;if(st&&s.ts&&st.ts&&s.ts<st.ts)return;const prevQ=st&&st.q;st=s;if(s.q!==prevQ){pick=null;$('#sentTxt').hidden=true}render()}
+function onMsg(m){
+  let d;try{d=JSON.parse(m.message)}catch(e){return}
+  if(m.topic===BASE+'-s')onState(d);
+  else if(m.topic===BASE+'-k'&&d.k==='ok'&&pend[d.n]){const f=pend[d.n];delete pend[d.n];f(d)}
+}
+async function poll(){
+  try{const r=await fetch(SRV+'/'+BASE+'-s/json?poll=1&since=latest');const t=await r.text();t.split('\n').filter(Boolean).forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')onMsg(m)}catch(e){}})}catch(e){}
+  if(!st){$('#loadTxt').textContent=VQ?'Het spel is nog niet gestart, of er is geen verbinding. We blijven het proberen.':'Nog geen spel gevonden. We blijven het proberen.';setTimeout(poll,4000)}
+}
+let es=null;
+function listen(){
+  try{if(es)es.close()}catch(e){}
+  es=new EventSource(SRV+'/'+BASE+'-s,'+BASE+'-k/sse');
+  es.onmessage=e=>{try{const m=JSON.parse(e.data);if(m.event==='message')onMsg(m)}catch(x){}};
+  es.onopen=()=>poll();
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){poll();if(!es||es.readyState===2)listen()}});
+if(!BASE)show('vErr');else{show('vLoad');listen();poll()}
+}
+</script>
+</body>
+</html>
